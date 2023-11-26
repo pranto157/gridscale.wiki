@@ -25,6 +25,7 @@ The payload should contain the updated city information:
   "name": "string",  # Name of the city
   "population": 0  # Population count of the city
 }
+```
 
 ### cURL Request
 ```
